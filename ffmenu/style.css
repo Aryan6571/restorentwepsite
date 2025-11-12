@@ -1,0 +1,96 @@
+
+@keyframes chamak {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes jugnu {
+  from { text-shadow: 0 0 5px#f3e3b3  ; }
+  to { text-shadow: 0 0 20px #f3e3b3 0 0 40px #f3e3b3; }
+}
+
+@keyframes chamkila {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Rubik", sans-serif;
+}
+html,body {
+  width: 100%;
+  height: 100%;
+  background-color:#0e0e0e;
+ background-image: url(https://i.pinimg.com/736x/e6/d1/68/e6d168bb337f2ed9ee89255033b9bf1c.jpg);
+
+}
+.menu {
+  max-width: 800px;
+  margin: auto;
+  background: rgba(0, 0, 0, 0.7);
+  border: 2px solid #f3e3b3;
+  border-radius: 15px;
+  padding: 20px 40px;
+  box-shadow: 0 0 20px #f3e3b3;
+  animation: slide 1.5s ease;
+  color:#f3e3b3; 
+}
+
+.menu-h {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.menu-h h1 {
+  /* font-family: "Brush Script MT", cursive; */
+  font-size: 50px;
+  color:#f3e3b3;
+  animation: jugnu 2s infinite alternate;
+}
+
+.menu-h h2 {
+  font-size: 28px;
+  color: #e6d6a6;
+}
+
+
+.section-title {
+  color:#f3e3b3 ;
+  font-size: 28px;
+  border-bottom: 2px solid #f3e3b3 ;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+  animation: chamak 2s ease;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 18px;
+  animation: chamak 1.5s ease;
+  color:#f3e3b3;
+
+}
+
+.item-price {
+  color:#f3e3b3;
+  font-weight: bold;
+}
+
+.f {
+  text-align: center;
+  margin-top: 20px;
+  color:#f3e3b3;
+  font-size: 14px;
+  animation: chamakila 3s ease;
+}
+
